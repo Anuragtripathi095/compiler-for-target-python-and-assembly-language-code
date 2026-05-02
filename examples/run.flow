@@ -1,0 +1,6 @@
+START
+number x -> 10
+number y -> 20
+number z -> x + y
+say z
+END
